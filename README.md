@@ -9,5 +9,4 @@
 ### Tools & Agent Workflows
 - **[mind](https://github.com/locoholy/mind)** — delete-first engineering & refactoring framework for coding agents (question, delete, simplify, accelerate, automate)
 - **[DeckTorrent](https://github.com/locoholy/DeckTorrent)** / **[DeckVoice](https://github.com/locoholy/DeckVoice)** — Steam Deck utilities (Transmission + Decky plugin, local Whisper voice input)
-- **[torrsearch](https://github.com/locoholy/torrsearch)** — zero-dependency local torrent metasearch (SSE + UDP scrape BEP 15)
 - **[smart-web-kit](https://github.com/locoholy/smart-web-kit)** / **[searxng-tor-skill](https://github.com/locoholy/searxng-tor-skill)** — web reading & private Tor search for AI agents
